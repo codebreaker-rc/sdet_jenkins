@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+
+<suite name="jenkins jobs testing" parallel="tests">
+
+    <test  name="jenkins parameterized test">
+
+        <parameter name="browser" value="${browser}"></parameter>
+        <parameter name="url" value="${url}"></parameter>
+        <classes>
+            <class name="ParameterizedTest">
+            </class>
+        </classes>
+    </test>
+
+</suite>
